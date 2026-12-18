@@ -13,26 +13,28 @@
 @media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#ececec;--muted:#a8a8a8;--card:#1c1c1c;--line:#2e2e2e;--accent:#6cc28f}}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,sans-serif}
 main{max-width:40rem;margin:0 auto;padding:3rem 1rem}
-.brand{display:flex;align-items:center;gap:.9rem;margin:0 0 .25rem}
-.brand img{width:56px;height:56px;flex:none}
-h1{font-size:2rem;margin:0}
-.tag{color:var(--muted);margin:0 0 2.5rem}
+.brand{display:flex;align-items:center;gap:1.1rem;margin:0 0 2.75rem}
+.brand img{width:72px;height:72px;flex:none}
+h1{font-size:2rem;line-height:1.15;margin:0}
+.tag{color:var(--muted);margin:.3rem 0 0}
 .game{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
 .game img{width:96px;height:96px;border-radius:12px;flex:none}
 .game h2{margin:0 0 .3rem;font-size:1.25rem}
 .game p{margin:0 0 .6rem}
 a{color:var(--accent)}
 footer{margin-top:2.5rem;color:var(--muted);font-size:.95rem}
-@media (max-width:30rem){.game{flex-direction:column}}
+@media (max-width:30rem){.game{flex-direction:column}.brand img{width:60px;height:60px}h1{font-size:1.65rem}}
 </style>
 </head>
 <body>
 <main>
 <header class="brand">
 <img src="wild-arc-studios-icon.png" alt="">
+<div>
 <h1>Wild Arc Studios</h1>
-</header>
 <p class="tag">Mixed-reality games for Meta Quest.</p>
+</div>
+</header>
 <section class="game">
 <img src="monkey-fling-icon.png" alt="Monkey Fling icon">
 <div>
