@@ -5,12 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wild Arc Studios</title>
 <meta name="description" content="Wild Arc Studios makes mixed-reality games for Meta Quest.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{--bg:#fbfaf7;--fg:#1b1b1b;--muted:#5d5d5d;--card:#fff;--line:#e4e1d9;--accent:#2f7d4f}
 @media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#ececec;--muted:#a8a8a8;--card:#1c1c1c;--line:#2e2e2e;--accent:#6cc28f}}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,sans-serif}
 main{max-width:40rem;margin:0 auto;padding:3rem 1rem}
-h1{font-size:2rem;margin:0 0 .25rem}
+.brand{display:flex;align-items:center;gap:.9rem;margin:0 0 .25rem}
+.brand img{width:56px;height:56px;flex:none}
+h1{font-size:2rem;margin:0}
 .tag{color:var(--muted);margin:0 0 2.5rem}
 .game{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
 .game img{width:96px;height:96px;border-radius:12px;flex:none}
@@ -23,7 +28,10 @@ footer{margin-top:2.5rem;color:var(--muted);font-size:.95rem}
 </head>
 <body>
 <main>
+<header class="brand">
+<img src="wild-arc-studios-icon.png" alt="">
 <h1>Wild Arc Studios</h1>
+</header>
 <p class="tag">Mixed-reality games for Meta Quest.</p>
 <section class="game">
 <img src="monkey-fling-icon.png" alt="Monkey Fling icon">
